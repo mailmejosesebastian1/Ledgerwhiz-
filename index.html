@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ledgerwhiz Tax Consultants</title>
+<link rel="icon" href="mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* VOICE: modern and premium — a private-bank calm with fintech polish
+   IDEA: fine stationery: ivory-white paper, navy ink, gold foil hairlines
+   PICTURE: airy hero with a glass consultation card on a soft navy/gold aura
+   COLOUR+TYPE: white + mist, navy #0c2149, gold #c69a2f; Manrope display, Instrument Serif italic accent, Inter text
+   LAYOUT: floating nav, hero+card, service marquee, stats, bento services, training, timeline, FAQ, CTA, footer */
+:root{color-scheme:light;--navy:#0c2149;--blue:#1d4ea8;--gold:#c69a2f;--gold2:#e4c278;--bg:#fff;--mist:#f6f7fb;--ink:#0f1b33;--mute:#5d6679;--line:#e7eaf1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;color:var(--navy);line-height:1.12;margin:0;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:800}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0;color:var(--gold)}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto}.band{padding:clamp(72px,9vw,120px) max(5vw,18px)}
+.pill{display:inline-flex;align-items:center;gap:8px;font:600 13px Inter,sans-serif;color:var(--navy);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px;box-shadow:0 4px 14px -8px #0c214933}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 #c69a2f88;animation:ping 2.4s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px #c69a2f00}}
+.sh{text-align:center;max-width:700px;margin:0 auto 56px}.sh h2{margin-top:16px}.sh p{color:var(--mute);margin:14px auto 0;font-size:17px}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font:700 15px Manrope,sans-serif;transition:transform .3s,box-shadow .3s,background .3s;overflow:hidden}
+.btn:hover{transform:translateY(-2px)}.btn em{font-style:normal;transition:transform .3s}.btn:hover em{transform:translateX(4px)}
+.pri{background:linear-gradient(180deg,#183067,#0c2149);color:#fff;box-shadow:0 1px 0 #ffffff22 inset,0 14px 30px -14px #0c2149cc}
+.pri::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff2e 50%,transparent 70%);transform:translateX(-100%);transition:transform .8s}.pri:hover::after{transform:translateX(100%)}
+.gl{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1px var(--line),0 8px 20px -14px #0c214966}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(24px);filter:blur(4px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
+.js .rv.in{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none;filter:none}}
+</style>
+</head>
+<body>
+
+<style>
+.navw{position:sticky;top:12px;z-index:50;padding:0 max(3vw,12px)}
+.nav{max-width:1180px;margin:12px auto 0;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 12px 10px 18px;background:#ffffffd9;backdrop-filter:blur(16px) saturate(1.4);border:1px solid #e7eaf1cc;border-radius:18px;box-shadow:0 10px 30px -20px #0c214955;transition:box-shadow .4s}
+.brand{margin-right:auto;display:flex}.brand img{height:40px;width:auto;display:block}
+.links{display:flex;gap:2px;flex-wrap:wrap}
+.links a{text-decoration:none;padding:9px 13px;border-radius:10px;font:600 14.5px Inter,sans-serif;color:var(--ink);transition:background .25s,color .25s}.links a:hover{background:var(--mist);color:var(--navy)}
+.menu{display:none;background:none;border:0;color:var(--navy);width:44px;height:44px;cursor:pointer}
+@media(max-width:980px){.menu{display:block}.links{display:none;width:100%;flex-direction:column;padding:6px 0}.links.open{display:flex}.nav .btn{display:none}.brand img{height:34px}}
+</style>
+<div class="navw"><header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Ledgerwhiz home"><img src="logo.png" alt="Ledgerwhiz — Clarity | Compliance | Confidence" width="521" height="120"></a>
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav class="links" id="links"><a href="#services">Services</a><a href="#about">About</a><a href="#training">Training</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+  <a class="btn pri" href="#contact" style="min-height:44px;padding:0 20px">Get in touch <em>→</em></a>
+</header></div>
+
+<style>
+.hero{position:relative;overflow:hidden;margin-top:-76px;padding-top:calc(76px + clamp(56px,8vw,110px))}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#0c214914 1px,transparent 1px);background-size:26px 26px;mask:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent)}
+.aura{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:drift 14s ease-in-out infinite alternate}
+.a1{width:520px;height:520px;background:#c9d8f5;left:-120px;top:-80px}.a2{width:420px;height:420px;background:#f3e2b8;right:-80px;top:60px;animation-delay:-6s}
+@keyframes drift{to{transform:translate(40px,30px) scale(1.08)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.4vw,66px);font-weight:800;margin-top:22px}
+.hero h1 .serif{font-size:1.08em}
+.hero p{color:var(--mute);font-size:18.5px;max-width:52ch;margin:22px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:36px;padding-top:26px;border-top:1px solid var(--line)}
+.proof div b{display:block;font:800 24px Manrope,sans-serif;color:var(--navy)}.proof div span{color:var(--mute);font-size:14px}
+.card{position:relative;background:#ffffffcc;backdrop-filter:blur(18px);border-radius:22px;padding:30px;box-shadow:0 40px 80px -40px #0c214966,0 0 0 1px #fff inset}
+.card::before{content:"";position:absolute;inset:0;border-radius:22px;padding:1px;background:linear-gradient(140deg,#e4c278,#e7eaf1 40%,#e7eaf1 60%,#c9d8f5);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.card h3{font-size:21px;font-weight:800}.card>p{color:var(--mute);margin:6px 0 20px;font-size:15px}
+form{display:grid;gap:12px}
+label{font:600 13px Inter,sans-serif;display:grid;gap:6px;color:var(--ink)}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px;transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px #1d4ea81f}
+.ok{display:none;padding:12px 14px;border-radius:12px;background:#ecf7f0;color:#185f3a;font-size:14.5px}.ok a{font-weight:700}
+.secure{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:13px;justify-content:center}
+@media(max-width:920px){.hero .wrap{grid-template-columns:1fr;gap:40px}}
+</style>
+<section class="hero band" id="top">
+  <div class="aura a1"></div><div class="aura a2"></div>
+  <div class="wrap">
+    <div class="rv">
+      <span class="pill"><i></i>Tax &amp; accounting partner · Pala, Kerala</span>
+      <h1>Tax &amp; compliance, handled with <span class="serif">precision</span> for Growing Businesses</h1>
+      <p>GST, income tax, company and LLP registrations, payroll, bookkeeping and outsourcing, managed end to end by Ledgerwhiz so you can focus on growth.</p>
+      <div class="cta"><a class="btn pri" href="#contact">Book a consultation <em>→</em></a><a class="btn gl" href="#services">Explore services</a></div>
+      <div class="proof"><div><b>16+</b><span>Compliance services</span></div><div><b>Pan-India</b><span>Online filing</span></div><div><b>On time</b><span>Due-date reminders</span></div></div>
+    </div>
+    <div class="card rv">
+      <h3>Request a consultation</h3><p>Tell us what you need. We'll reply on WhatsApp.</p>
+      <form id="qf">
+        <label>Full name<input id="qn" required autocomplete="name"></label>
+        <label>Mobile number<input id="qp" required inputmode="tel" autocomplete="tel"></label>
+        <label>Service<select id="qs"></select></label>
+        <button class="btn pri" type="submit">Request consultation <em>→</em></button>
+        <div class="ok" id="qok">Your request is ready. <a id="qa" target="_blank" rel="noopener">Send it on WhatsApp</a></div>
+        <span class="secure"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Your details stay private</span>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+.mq{padding:22px 0;border-block:1px solid var(--line);overflow:hidden;mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq .row{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mq span{font:600 15px Manrope,sans-serif;color:#8a93a6;white-space:nowrap;padding:0 26px;display:flex;align-items:center;gap:26px}
+.mq span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div class="row" id="tk"></div></div>
+
+<style>
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.bx{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,2.4vw,32px);overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.bx::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--x,50%) var(--y,50%),#e4c27833,transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.bx:hover{transform:translateY(-4px);box-shadow:0 30px 60px -40px #0c214988}.bx:hover::before{opacity:1}
+.s3{grid-column:span 3}.s2{grid-column:span 2}.s4{grid-column:span 4}.s6{grid-column:span 6}
+.bx.ft{background:linear-gradient(160deg,#fbf6ea,#fff 60%);border-color:#efe2c2}
+.bh{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.bi{width:46px;height:46px;border-radius:14px;background:linear-gradient(160deg,#183067,#0c2149);display:grid;place-items:center;flex:none;box-shadow:0 10px 20px -12px #0c2149}
+.bx h3{font-size:22px;font-weight:800}.bx>p{color:var(--mute);font-size:15px;margin:8px 0 16px;max-width:46ch}
+.sl{list-style:none;padding:0;margin:0;display:grid}
+.s6 .sl{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:22px}.s4 .sl{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}
+.sv{width:100%;display:flex;align-items:center;gap:10px;background:none;border:0;border-top:1px solid var(--line);padding:12px 0;font:600 15px Inter,sans-serif;color:var(--ink);text-align:left;cursor:pointer;min-height:48px;position:relative}
+.sv b{flex:1;font-weight:600;transition:color .25s}.sv .ar{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--mist);color:var(--navy);font-size:13px;transition:background .3s,color .3s,transform .3s}
+.sv:hover b{color:var(--blue)}.sv:hover .ar{background:var(--navy);color:#fff;transform:rotate(-45deg)}
+@media(max-width:980px){.s2,.s3,.s4{grid-column:span 3}.s6 .sl{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){.bento{grid-template-columns:1fr}.s2,.s3,.s4,.s6{grid-column:auto}.s6 .sl,.s4 .sl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services"><div class="wrap">
+  <div class="sh rv"><span class="pill"><i></i>Services</span><h2>Complete compliance, <span class="serif">one</span> trusted desk</h2><p>Select any service to see what we handle and the documents to keep ready.</p></div>
+  <div class="bento" id="bento"></div>
+</div></section>
+
+<style>
+.about{background:var(--mist)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.about p.l{color:var(--mute);font-size:17px;margin:18px 0 0}
+.vals{display:grid;gap:14px}
+.val{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;transition:transform .4s,box-shadow .4s}
+.val:hover{transform:translateX(6px);box-shadow:0 20px 40px -30px #0c214988}
+.val i{width:42px;height:42px;border-radius:12px;background:#fbf3df;display:grid;place-items:center;flex:none;font-style:normal}
+.val b{font:800 17px Manrope,sans-serif;color:var(--navy);display:block}.val span{color:var(--mute);font-size:15px}
+@media(max-width:880px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <div class="rv"><span class="pill"><i></i>About Ledgerwhiz</span><h2 style="margin-top:16px">Clarity. Compliance. <span class="serif">Confidence.</span></h2>
+    <p class="l">LedgerWhiz OPC Private Limited is a tax and accounting practice in Pala, Kerala, led by Jose Sebastian. We look after the filings, registrations and books every business needs, with clear communication at every step, for clients at our office and online across India.</p></div>
+  <div class="vals">
+    <div class="val rv"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c69a2f" stroke-width="2"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 8v4l3 2"/></svg></i><div><b>Always on time</b><span>Due dates tracked and reminders sent, so nothing is filed late.</span></div></div>
+    <div class="val rv"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c69a2f" stroke-width="2"><path d="M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6zM9 12l2 2 4-4"/></svg></i><div><b>Accurate &amp; private</b><span>Every return reviewed before filing; your data handled with care.</span></div></div>
+    <div class="val rv"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c69a2f" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h6"/></svg></i><div><b>Transparent fees</b><span>Fee and timeline shared before any work begins.</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.tg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:18px}
+.course{position:relative;border-radius:26px;padding:clamp(26px,3.4vw,44px);background:linear-gradient(160deg,#fff,#f8f9fd);border:1px solid var(--line);overflow:hidden}
+.course::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(#f3e2b8,transparent 70%)}
+.course h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;position:relative}
+.course>p{color:var(--mute);margin:10px 0 20px;position:relative;max-width:52ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;position:relative}
+.meta span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px}.meta b{color:var(--navy)}
+.mods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;position:relative}
+.mod{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;transition:border-color .3s,transform .3s}.mod:hover{border-color:var(--gold2);transform:translateY(-3px)}
+.mod small{font:700 12px Manrope,sans-serif;color:var(--gold);letter-spacing:.06em}.mod b{font:800 16px Manrope,sans-serif;color:var(--navy);display:block;margin:4px 0}.mod span{color:var(--mute);font-size:14px;line-height:1.5;display:block}
+.tside{display:grid;gap:18px;align-content:start}
+.op{border:1px solid var(--line);border-radius:22px;padding:24px;background:#fff}
+.op h3{font-size:19px;font-weight:800;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.op p{color:var(--mute);margin:8px 0 0;font-size:15px}
+.tag{font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:99px;background:#ecf7f0;color:#185f3a}
+.op.go{background:linear-gradient(160deg,#fbf6ea,#fff);border-color:#efe2c2}
+.outc{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}.outc li{display:flex;gap:10px;font-size:15px}.outc li::before{content:"✓";color:var(--gold);font-weight:800}
+@media(max-width:900px){.tg{grid-template-columns:1fr}}@media(max-width:520px){.mods{grid-template-columns:1fr}}
+</style>
+<section class="band" id="training"><div class="wrap">
+  <div class="sh rv"><span class="pill"><i></i>Training</span><h2>Become a <span class="serif">job-ready</span> accountant in one month</h2><p>Online one-to-one Practical Accounting Course for commerce graduates.</p></div>
+  <div class="tg">
+    <div class="course rv">
+      <h3>Practical Accounting Course</h3>
+      <p>Learn the real work of an accounts executive from a practising tax consultant, with live entries, returns and Tally Prime.</p>
+      <div class="meta"><span>Mode <b>Online, one-to-one</b></span><span>Duration <b>1 month</b></span><span>Software <b>Tally Prime</b></span></div>
+      <div class="mods">
+        <div class="mod"><small>MODULE 1</small><b>Bookkeeping &amp; Tally</b><span>Vouchers, ledgers, bank reconciliation and reports.</span></div>
+        <div class="mod"><small>MODULE 2</small><b>GST</b><span>Invoicing, GSTR-1, GSTR-3B and input tax credit.</span></div>
+        <div class="mod"><small>MODULE 3</small><b>TDS &amp; Payroll</b><span>TDS returns, salary processing and PF basics.</span></div>
+        <div class="mod"><small>MODULE 4</small><b>Income Tax &amp; Finalisation</b><span>ITR filing and year-end finalisation.</span></div>
+      </div>
+    </div>
+    <div class="tside">
+      <div class="op rv"><h3>Online one-to-one <span class="tag">Now enrolling</span></h3><p>Personal live sessions with the trainer over screen-share, at times that suit you.</p></div>
+      <div class="op rv"><h3>What you'll learn to do</h3><ul class="outc"><li>Maintain complete books in Tally Prime</li><li>File GST and TDS returns</li><li>Process payroll and PF</li><li>File ITRs and finalise accounts</li></ul></div>
+      <div class="op go rv"><h3>Ready to start?</h3><p>Ask about fees and available class slots.</p><a class="btn pri" style="margin-top:16px" target="_blank" rel="noopener" href="https://wa.me/919995394549?text=Hi%20Ledgerwhiz%2C%20I%27d%20like%20details%20of%20the%20online%20one-to-one%20Practical%20Accounting%20Course.">Enquire now <em>→</em></a></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.proc{background:var(--mist)}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative}
+.tl::before{content:"";position:absolute;top:27px;left:6%;right:6%;height:1px;background:linear-gradient(90deg,var(--line),var(--gold2),var(--line));transform:scaleX(var(--p,0));transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.stp{position:relative}
+.stp .n{width:54px;height:54px;border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font:800 18px Manrope,sans-serif;color:var(--navy);box-shadow:0 12px 24px -16px #0c214988;margin-bottom:20px}
+.stp h3{font-size:18px;font-weight:800;margin-bottom:6px}.stp p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.tl{grid-template-columns:1fr 1fr;row-gap:36px}.tl::before{display:none}}@media(max-width:480px){.tl{grid-template-columns:1fr}}
+</style>
+<section class="band proc" id="process"><div class="wrap">
+  <div class="sh rv"><span class="pill"><i></i>Process</span><h2>Simple, clear, <span class="serif">dependable</span></h2></div>
+  <div class="tl" id="tl">
+    <div class="stp rv"><div class="n">01</div><h3>Share your need</h3><p>WhatsApp, call or send the enquiry form.</p></div>
+    <div class="stp rv"><div class="n">02</div><h3>Checklist &amp; quote</h3><p>Documents list, fee and timeline, upfront.</p></div>
+    <div class="stp rv"><div class="n">03</div><h3>Prepare &amp; review</h3><p>We prepare the work and review it with you.</p></div>
+    <div class="stp rv"><div class="n">04</div><h3>Filed &amp; confirmed</h3><p>Acknowledgement sent, next due date reminded.</p></div>
+  </div>
+</div></section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.faq .sh{text-align:left;margin:0}
+details{border-bottom:1px solid var(--line)}details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 0;font:700 17px Manrope,sans-serif;color:var(--navy);display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";width:30px;height:30px;border-radius:50%;background:var(--mist);display:grid;place-items:center;flex:none;font-weight:500;transition:transform .35s,background .35s}
+details[open] summary::after{transform:rotate(45deg);background:#fbf3df}
+details>div{padding:0 0 20px;color:var(--mute);max-width:60ch}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="faq"><div class="wrap">
+  <div class="sh rv"><span class="pill"><i></i>FAQ</span><h2>Questions, <span class="serif">answered</span></h2><p style="margin-left:0">Can't find what you need? Message us on WhatsApp.</p></div>
+  <div id="faqs"></div>
+</div></section>
+
+<style>
+.ctaw{padding:0 max(5vw,18px) clamp(72px,9vw,120px)}
+.cta2{position:relative;max-width:1180px;margin:0 auto;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,#f2f5fc,#fbf6ea);border:1px solid var(--line);padding:clamp(32px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.cta2::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#0c214912 1px,transparent 1px);background-size:22px 22px;mask:linear-gradient(90deg,#000,transparent)}
+.cta2>*{position:relative}
+.cta2 h2{font-size:clamp(30px,3.8vw,48px)}
+.ci{display:grid;gap:16px;margin-top:28px}
+.ci a,.ci div{display:flex;gap:14px;align-items:center;text-decoration:none;font-weight:600;color:var(--navy)}
+.ci i{width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;flex:none;font-style:normal}
+.ci small{display:block;color:var(--mute);font-weight:500;font-size:13px}
+.cf{background:#fff;border-radius:22px;padding:clamp(22px,2.6vw,30px);box-shadow:0 30px 60px -40px #0c214988;grid-template-columns:1fr 1fr}
+.cf .f{grid-column:1/-1}
+@media(max-width:880px){.cta2,.cf{grid-template-columns:1fr}}
+</style>
+<div class="ctaw" id="contact"><div class="cta2 rv">
+  <div><span class="pill"><i></i>Contact</span><h2 style="margin-top:16px">Let's make your compliance <span class="serif">effortless</span></h2>
+    <div class="ci">
+      <a href="tel:+919995394549"><i>☎</i><span><small>Call / WhatsApp</small>+91 99953 94549</span></a>
+      <a href="mailto:mailtoledgerwhiz@gmail.com"><i>✉</i><span><small>Email</small>mailtoledgerwhiz@gmail.com</span></a>
+      <div><i>⌂</i><span><small>Office</small>376/4, 1st Floor, Puthumana Arcade, Near Axis Bank, Kottaramattom, Pala, Kerala 686575</span></div>
+    </div></div>
+  <form class="cf" id="cf">
+    <label>Full name<input id="cn" required autocomplete="name"></label>
+    <label>Mobile number<input id="cp" required inputmode="tel" autocomplete="tel"></label>
+    <label class="f">Service<select id="cs"></select></label>
+    <label class="f">Message<textarea id="cm" rows="3" placeholder="Tell us briefly what you need"></textarea></label>
+    <button class="btn pri f" type="submit">Send enquiry <em>→</em></button>
+    <div class="ok f" id="cok">Your enquiry is ready. <a id="ca" target="_blank" rel="noopener">Send it on WhatsApp</a></div>
+  </form>
+</div></div>
+
+<style>
+footer{border-top:1px solid var(--line);padding:48px max(5vw,18px) 96px;font-size:14.5px;color:var(--mute)}
+.fg{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px}
+footer img{height:38px;width:auto}footer h4{color:var(--navy);font:800 14px Manrope,sans-serif;margin:0 0 14px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:var(--navy)}
+.copy{max-width:1180px;margin:36px auto 0;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.fg{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fg{grid-template-columns:1fr}}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:18px;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px #25d366;transition:transform .3s}.wa:hover{transform:translateY(-3px)}
+.modal{position:fixed;inset:0;z-index:70;background:#0c214966;backdrop-filter:blur(8px);display:grid;place-items:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal.on{opacity:1;pointer-events:auto}
+.sheet{background:#fff;border-radius:24px;max-width:500px;width:100%;padding:30px;transform:translateY(20px) scale(.98);transition:transform .4s cubic-bezier(.2,.7,.2,1);max-height:90vh;overflow:auto;box-shadow:0 40px 80px -30px #0c214999}.modal.on .sheet{transform:none}
+.sheet ul{padding-left:20px;color:var(--mute)}.x{float:right;width:40px;height:40px;border:0;background:var(--mist);border-radius:50%;cursor:pointer;font-size:20px;color:var(--ink)}
+</style>
+<footer>
+  <div class="fg">
+    <div><img src="logo.png" alt="Ledgerwhiz" width="165" height="38"><p style="margin:16px 0 0;max-width:34ch">Tax, accounting and compliance services for businesses across India, from Pala, Kerala.</p></div>
+    <div><h4>Services</h4><ul><li><a href="#services">GST</a></li><li><a href="#services">Income Tax</a></li><li><a href="#services">Registrations</a></li><li><a href="#services">Outsourcing</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#training">Training</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+919995394549">+91 99953 94549</a></li><li><a href="mailto:mailtoledgerwhiz@gmail.com">mailtoledgerwhiz@gmail.com</a></li><li>Kottaramattom, Pala, Kerala 686575</li></ul></div>
+  </div>
+  <div class="copy"><span>© <span id="yr"></span> LedgerWhiz OPC Private Limited</span><span>Clarity | Compliance | Confidence</span></div>
+</footer>
+<a class="wa" href="https://wa.me/919995394549" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.2.3 0 .5.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+<div class="modal" id="md" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet"><button class="x" id="mx" aria-label="Close">×</button><div id="mb"></div></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const WA='https://wa.me/919995394549?text=';
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const S=[
+['acc','Accounting & Bookkeeping','Monthly books in Tally or your preferred software, with clean ledgers and reports.',['Bank statements','Sales & purchase bills','Expense vouchers'],'M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 5v16M8 7h7M8 11h7'],
+['tax','Income Tax Filing (ITR)','ITR for salaried people, professionals, businesses and firms.',['PAN & Aadhaar','Form 16 or income details','Bank statements and AIS'],'M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h4'],
+['tax','Tax Consulting & Planning','Advice on tax savings, notices and the right regime for you.',['Previous returns','Income & investment details','Any notices received'],'M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z'],
+['gst','GST Registration','New GSTIN for proprietors, firms, companies and LLPs.',['PAN & Aadhaar of owners','Proof of business address','Bank account details','Photograph'],'M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6zM9 12l2 2 4-4'],
+['gst','GST Return Filing','GSTR-1, GSTR-3B and annual returns, filed on time every month.',['Sales invoices','Purchase invoices','GST portal login'],'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M8 14h3'],
+['tax','TDS Returns','Quarterly TDS returns and Form 16/16A generation.',['TAN','Payment & deduction details','PAN of deductees'],'M19 5L5 19M6.5 9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM17.5 20a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'],
+['acc','Payroll & PF Compliance','Salary processing, PF challans and monthly returns.',['Employee details','Attendance & salary data','Establishment PF code'],'M16 20v-2a4 4 0 0 0-8 0v2M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM20 20v-1.5a3 3 0 0 0-2.5-3M4 20v-1.5a3 3 0 0 1 2.5-3'],
+['reg','Private Limited / OPC Registration','Company incorporation with name approval, PAN and TAN.',['PAN, Aadhaar & photos of directors','Registered office proof','Proposed company names'],'M4 21V5l8-3v19M12 21h8V9l-8-3M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2'],
+['reg','LLP Registration','Limited Liability Partnership setup with the LLP agreement.',['PAN & Aadhaar of partners','Office address proof','Capital & profit-share terms'],'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1'],
+['reg','Partnership Firm Registration','Partnership deed drafting and firm registration.',['ID proof of partners','Deed terms','Office address proof'],'M3 11l4-4 5 3 5-3 4 4M7 7v6l5 5 5-5V7M10 15l2 2'],
+['reg','Startup India Recognition','DPIIT recognition to unlock Startup India benefits.',['Certificate of incorporation','Note on your innovation','Website or pitch details'],'M5 19c1-3 2-4 4-5M14 4c4 0 6 2 6 6l-7 7-6-6zM15 9h.01M9 15l-4 1 1-4'],
+['reg','Import Export Code (IEC)','IEC registration so you can import or export goods and services.',['PAN of the business','Address proof','Cancelled cheque or bank certificate'],'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18'],
+['reg','Udyam (MSME) Registration','MSME certificate for loans, subsidies and tenders.',['Aadhaar of owner','PAN and GSTIN','Business activity details'],'M3 21V11l6 3v-3l6 3V7l6 3v11zM7 18h2M12 18h2M17 18h2'],
+['reg','Trademark Registration','Protect your brand name and logo, filed through our trademark attorney partner.',['Brand name or logo','Applicant ID & address','Date of first use, if any'],'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM7 9h5M9.5 9v6M14 15V9l1.5 3L17 9v6'],
+['acc','Outsourcing Services','Back-office support for CA firms and businesses: bookkeeping, reconciliation, GST/ITR data prep, TDS and payroll.',['Scope of work','Software access or data exports','Monthly volume estimate'],'M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4'],
+['reg','Digital Signature (DSC)','Class 3 DSC tokens for individuals and organisations.',['PAN & Aadhaar','Mobile & email for verification','Photograph'],'M14.5 3a6.5 6.5 0 1 1-6.2 8.5L3 17v4h4v-2h2v-2h2l1.4-1.4A6.5 6.5 0 0 1 14.5 3zM16 8h.01']];
+
+const G=[['gst','GST','Registration and monthly returns, filed accurately and on time.','s3 ft','M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6zM9 12l2 2 4-4'],['tax','Income Tax','ITR filing, TDS returns and expert tax planning.','s3','M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'],['reg','Business Registrations','Start, protect and grow your business the right way.','s6','M4 21V5l8-3v19M12 21h8V9l-8-3M7 8h2M7 12h2M15 12h2'],['acc','Accounting & Outsourcing','Books, payroll, PF and back-office support for businesses and CA firms.','s6','M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 5v16M8 7h7M8 11h7']];
+const ico=(p,c)=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${p}"/></svg>`;
+$('#bento').innerHTML=G.map(g=>`<div class="bx ${g[3]} rv"><div class="bh"><span class="bi">${ico(g[4],'#e4c278')}</span><h3>${esc(g[1])}</h3></div><p>${esc(g[2])}</p><ul class="sl">${S.map((s,i)=>s[0]==g[0]?`<li><button class="sv" data-i="${i}"><b>${esc(s[1])}</b><span class="ar">→</span></button></li>`:'').join('')}</ul></div>`).join('');
+for(const b of document.querySelectorAll('.bx'))b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',(e.clientX-r.left)+'px');b.style.setProperty('--y',(e.clientY-r.top)+'px')});
+const tk=['GST Registration','GST Returns','Income Tax Filing','TDS Returns','Private Limited & OPC','LLP Registration','Startup India','Import Export Code','Udyam (MSME)','Trademark','Payroll & PF','Outsourcing','Digital Signature'];
+$('#tk').innerHTML=[...tk,...tk].map(t=>`<span>${esc(t)}</span>`).join('');
+const opts=S.map(s=>`<option>${esc(s[1])}</option>`).join('')+'<option>Practical Accounting Course (training)</option><option>Other</option>';
+$('#qs').innerHTML=opts;$('#cs').innerHTML=opts;
+const md=$('#md');
+const open=i=>{const s=S[i];$('#mb').innerHTML=`<span class="bi" style="margin-bottom:16px">${ico(s[4],'#e4c278')}</span><h3 id="mt" style="font-size:23px;font-weight:800">${esc(s[1])}</h3><p style="color:var(--mute)">${esc(s[2])}</p><b>Documents to keep ready</b><ul>${s[3].map(d=>`<li>${esc(d)}</li>`).join('')}</ul><a class="btn pri" target="_blank" rel="noopener" href="${WA+encodeURIComponent('Hi Ledgerwhiz, I need help with '+s[1]+'.')}">Enquire on WhatsApp <em>→</em></a>`;md.classList.add('on');$('#mx').focus()};
+$('#bento').addEventListener('click',e=>{const c=e.target.closest('.sv');if(c)open(+c.dataset.i)});
+const close=()=>md.classList.remove('on');$('#mx').addEventListener('click',close);md.addEventListener('click',e=>{if(e.target===md)close()});document.addEventListener('keydown',e=>{if(e.key=='Escape')close()});
+const F=[['Can everything be done online?','Yes. Most services are handled over WhatsApp and email. You share documents online and we send back the acknowledgement or certificate.'],
+['Which documents do I need to start?','It depends on the service. Select any service above to see the usual list, and we will send you an exact checklist.'],
+['Do you work with businesses outside Kerala?','Yes. GST, income tax, company, LLP, IEC and most other filings are online, so we can help clients anywhere in India.'],
+['How are the training classes held?','Online, one-to-one. You join live sessions with the trainer over screen-share and practise on your own computer, at times that suit you.'],
+['Do you offer outsourcing for CA firms?','Yes. We handle bookkeeping, reconciliation, GST and ITR data preparation, TDS and payroll processing as a back office for CA firms and businesses.'],
+['Will I know the fees upfront?','Yes. We share the fee and timeline before we begin, so there are no surprises.']];
+$('#faqs').innerHTML=F.map(f=>`<details class="rv"><summary>${f[0]}</summary><div>${f[1]}</div></details>`).join('');
+const wire=(f,n,p,s,m,ok,a,lead)=>$(f).addEventListener('submit',e=>{e.preventDefault();const t=`Hi Ledgerwhiz, I'm ${$(n).value} (${$(p).value}). ${lead} ${$(s).value}. ${m?$(m).value:''}`;$(a).href=WA+encodeURIComponent(t.trim());$(ok).style.display='block'});
+wire('#qf','#qn','#qp','#qs',null,'#qok','#qa','I would like a consultation for');
+wire('#cf','#cn','#cp','#cs','#cm','#cok','#ca','I have an enquiry about');
+$('#menu').addEventListener('click',()=>{const o=$('#links').classList.toggle('open');$('#menu').setAttribute('aria-expanded',o)});
+$('#links').addEventListener('click',e=>{if(e.target.tagName=='A')$('#links').classList.remove('open')});
+$('#yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;en.target.classList.add('in');if(en.target.id=='tl')en.target.style.setProperty('--p',1);io.unobserve(en.target)}),{threshold:.1});
+document.querySelectorAll('.rv,#tl').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
